@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f5f7fa;
+    color: #333;
+}
+
+header {
+    background-color: #8a1538;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+nav {
+    background-color: #b31b1b;
+    padding: 15px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+nav ul li {
+    margin: 10px 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: yellow;
+}
+
+.admission-section {
+    background-color: white;
+    width: 80%;
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.admission-section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #8a1538;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background-color: #8a1538;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #5e0f26;
+}
+
+/* Response Message */
+#responseMessage {
+    margin-top: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.requirements-section {
+    background-color: white;
+    width: 80%;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.requirements-section h2 {
+    margin-bottom: 15px;
+    color: #8a1538;
+    text-align: center;
+}
+
+.requirements-section ul {
+    list-style: none;
+}
+
+.requirements-section li {
+    margin: 12px 0;
+    font-size: 17px;
+}
+
+footer {
+    background-color: #8a1538;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
